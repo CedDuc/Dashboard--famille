@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:51:39.274775+01:00",
+  "generatedAt": "2026-12-12T10:14:36.285673+01:00",
   "events": [
-    {
-      "title": "Entraînement volley ",
-      "location": "",
-      "start": "2026-12-11T18:30:00+01:00",
-      "end": "2026-12-11T20:30:00+01:00",
-      "allDay": false
-    },
     {
       "title": "Entraînement volley ",
       "location": "Collège Voltaire\n68 Avenue Georges Braque, 84700 Sorgues, France",
@@ -21,6 +14,13 @@
       "start": "2026-12-18T18:30:00+01:00",
       "end": "2026-12-18T20:30:00+01:00",
       "allDay": false
+    },
+    {
+      "title": "Anniversaire enzo",
+      "location": "",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": "2026-12-20T00:00:00+01:00",
+      "allDay": true
     }
   ],
   "courses": [
@@ -29,5 +29,10 @@
     "Eau"
   ],
   "birthdays": [],
-  "important": []
+  "important": [
+    {
+      "title": "Anniversaire enzo",
+      "start": "2026-12-19T00:00:00+01:00"
+    }
+  ]
 }
